@@ -1,0 +1,28 @@
+package com.yupi.yupicturebackend.model.vo.analyze;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.io.Serializable;
+
+/**
+ * 用户空间上传行为相应
+ */
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class SpaceUserAnalyzeResponse implements Serializable {
+
+    /**
+     * 时间区间
+     */
+    private String period;
+
+    /**
+     * 上传数量
+     */
+    private Long count;
+
+    private static final long serialVersionUID = 1L;
+}
